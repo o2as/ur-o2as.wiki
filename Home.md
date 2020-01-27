@@ -29,7 +29,7 @@ Consult the links below to access external resources related to the project.
 
 ## Troubleshooting
 
-If you have a problem, check below if it is already answered. If the steps don't help, please ask in the Slack.
+If you have a problem, check below if it is already answered.
 
 ### A camera or sensor I want to use does not work
 
